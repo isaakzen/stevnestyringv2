@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "id": 1776024012059,
+      "name": "rghrh",
+      "club": "",
+      "ageClass": "11J",
+      "distances": [
+        "100m"
+      ]
+    },
+    {
+      "id": 1776024015101,
+      "name": "rhrjfgh",
+      "club": "",
+      "ageClass": "11J",
+      "distances": [
+        "100m"
+      ]
+    }
+  ],
+  "races": [
+    {
+      "type": "race",
+      "event": "100m",
+      "heat": "Par 1",
+      "inner": "rghrh",
+      "outer": "rhrjfgh",
+      "innerId": 1776024012059,
+      "outerId": 1776024015101,
+      "meetType": "NNM",
+      "classGroup": "Rekrutt/11",
+      "day": 1,
+      "result": {
+        "innerClock1": "17.64",
+        "innerClock2": "",
+        "innerClock3": "",
+        "innerClock4": "",
+        "innerRemark": "",
+        "innerUnofficial": "",
+        "innerOfficial": "",
+        "innerFall": false,
+        "outerClock1": "18.82",
+        "outerClock2": "",
+        "outerClock3": "",
+        "outerClock4": "",
+        "outerRemark": "",
+        "outerUnofficial": "",
+        "outerOfficial": "",
+        "outerFall": false
+      },
+      "locked": false
+    }
+  ],
+  "eventName": "Harstad SK – Stevnestyring",
+  "startlistLocked": true,
+  "startlistApproved": true,
+  "startlistNeedsReapproval": false,
+  "tidtakerSettings": {
+    "activeClockCount": 4
+  },
+  "dataSyncToken": "sync-1e0sn0t",
+  "updatedAt": "2026-04-18T08:25:14.490Z",
+  "recentEvents": []
+}
